@@ -1,0 +1,6 @@
+model,baseline,mean_diff,ci_low,ci_high,series_better,n_series
+Dynamic regression + marketing,Seasonal naive,-0.9164,-1.0519,-0.7851,10,10
+Gradient boosting,Seasonal naive,-0.7402,-0.8528,-0.6239,10,10
+ETS (damped),Seasonal naive,-0.17,-0.2466,-0.0905,9,10
+SARIMA,Seasonal naive,-0.1448,-0.215,-0.0749,8,10
+Dynamic regression (calendar only),Seasonal naive,-0.1309,-0.2119,-0.048,7,10

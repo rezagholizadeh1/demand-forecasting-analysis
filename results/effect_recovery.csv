@@ -1,0 +1,4 @@
+effect,corr,mean_error,mean_abs_error,ci_coverage
+price_elasticity,0.9549,0.0946,0.1257,0.8
+promo_lift_log,0.9765,0.0146,0.0225,0.7
+ad_effect,0.1695,0.004,0.0387,0.8

@@ -1,0 +1,4 @@
+model,baseline,mean_diff,ci_low,ci_high,series_better,n_series
+Dynamic regression + marketing,Dynamic regression (calendar only),-0.7854,-0.8799,-0.6881,10,10
+Dynamic regression + marketing,SARIMA,-0.7716,-0.8689,-0.6714,10,10
+Dynamic regression + marketing,Gradient boosting,-0.1762,-0.252,-0.0989,9,10

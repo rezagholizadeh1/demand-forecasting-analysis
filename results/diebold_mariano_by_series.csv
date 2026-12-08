@@ -1,0 +1,11 @@
+series_id,DM statistic,p_value,better_at_5pct
+cat_01,-5.4697,0.0,True
+cat_02,-4.6473,0.0,True
+cat_03,-9.9702,0.0,True
+cat_04,-6.5618,0.0,True
+cat_05,-5.2945,0.0,True
+cat_06,-4.1047,0.0001,True
+cat_07,-5.5967,0.0,True
+cat_08,-14.3527,0.0,True
+cat_09,-9.1573,0.0,True
+cat_10,-7.8794,0.0,True
